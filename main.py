@@ -90,9 +90,9 @@ word_total = len(words)
 
 # Celkem slov začínajících velkým písmenem
 word_start_upper = len([w for w in words if w[0].isupper() and not w.isupper()])
-# Celkem slov psanych  velkým písmenem
+# Celkem slov psanych  velkým písmem
 word_total_upper = len([w for w in words if w.isupper()])
-# Celkem slov psanych  malým písmenem
+# Celkem slov psanych  malým písmem
 word_total_lower = len([w for w in words if w.islower()])
 # Celkem čísel
 word_digit = len([w for w in words if w[0].isdigit()])
