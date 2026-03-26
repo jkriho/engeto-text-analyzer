@@ -115,6 +115,13 @@ print("-" * 45)
 print("| LEN | OCCURENCES                    | NR. |")
 print("-" * 45)
 
-for ln, cnt in word_result.items():
-    print(f"|  {ln:>2} | " + "*" * cnt + " " * (30 - cnt) + "| " + f"{cnt:>3}" + " |")
+for word_len, word_cnt in word_result.items():
+    print(
+        f"|  {word_len:>2} | "
+        + "*" * word_cnt
+        + " " * (30 - word_cnt)
+        + "| "
+        + f"{word_cnt:>3}"
+        + " |"
+    )
 print("-" * 45)
