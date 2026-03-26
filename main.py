@@ -67,7 +67,7 @@ print(f"  We have {text_count} texts to be analyzed")
 print("-" * 45)
 print("")
 
-# Zadat cislo textu který bude analyzován
+# Zjistit cislo textu který bude analyzován
 txt_number = ""
 while True:
     txt_number = input(f"  Enter a number btw. 1 and {text_count} to select: ")
@@ -99,10 +99,11 @@ word_digit = len([w for w in words if w[0].isdigit()])
 # suma čísel
 word_suma = sum([int(x) for x in words if x.isdigit()])
 
-# zjisti unikátní délu slov a jejich počet
+# zjisti unikátní délku slov a jejich počet
 word_length = [len(w) for w in words]
 word_result = defaultdict(int, {x: word_length.count(x) for x in set(word_length)})
 
+# Vytiskni výslednou statistiku
 print("-" * 45)
 print(f"  There are {word_total} words in the selected text")
 print(f"  There are {word_start_upper} titlecase words")
